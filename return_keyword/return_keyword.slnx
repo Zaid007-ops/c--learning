@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="return_keyword/return_keyword.vcxproj" Id="a8542d90-5df2-4c17-9e27-8b39b014a458" />
+</Solution>
